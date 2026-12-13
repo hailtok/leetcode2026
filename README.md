@@ -8,18 +8,18 @@
 | 難度 | 數量 |
 |------|------|
 | 🟢 Easy | 194 |
-| 🟡 Medium | 469 |
-| 🔴 Hard | 113 |
-| **總計** | **776** |
+| 🟡 Medium | 470 |
+| 🔴 Hard | 114 |
+| **總計** | **778** |
 
 ## 📁 資料夾分類
 
 | 題號區間 | 收錄數量 | 連結 |
 |:--------:|:--------:|:----:|
-| **0001-1000** | 442 題 | [進入目錄](./0001-1000/) |
+| **0001-1000** | 443 題 | [進入目錄](./0001-1000/) |
 | **1001-2000** | 154 題 | [進入目錄](./1001-2000/) |
 | **2001-3000** | 106 題 | [進入目錄](./2001-3000/) |
-| **3001-4000** | 74 題 | [進入目錄](./3001-4000/) |
+| **3001-4000** | 75 題 | [進入目錄](./3001-4000/) |
 
 ## 📝 題目列表（僅展示題號 #1 ～ #300）
 
@@ -62,6 +62,7 @@
 | 34 | [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | 🟡 Medium | [0001-1000](./0001-1000/) | [解答](./0001-1000/0034_find_first_and_last_position_of_element_in_sorted_array.cpp) |
 | 35 | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | 🟢 Easy | [0001-1000](./0001-1000/) | [解答](./0001-1000/0035_search_insert_position.cpp) |
 | 36 | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) | 🟡 Medium | [0001-1000](./0001-1000/) | [解答](./0001-1000/0036_valid_sudoku.cpp) |
+| 37 | [Sudoku Solver](https://leetcode.com/problems/sudoku-solver/) | 🔴 Hard | [0001-1000](./0001-1000/) | [解答](./0001-1000/0037_sudoku_solver.cpp) |
 | 39 | [Combination Sum](https://leetcode.com/problems/combination-sum/) | 🟡 Medium | [0001-1000](./0001-1000/) | [解答](./0001-1000/0039_combination_sum.cpp) |
 | 40 | [Combination Sum II](https://leetcode.com/problems/combination-sum-ii/) | 🟡 Medium | [0001-1000](./0001-1000/) | [解答](./0001-1000/0040_combination_sum_ii.cpp) |
 | 41 | [First Missing Positive](https://leetcode.com/problems/first-missing-positive/) | 🔴 Hard | [0001-1000](./0001-1000/) | [解答](./0001-1000/0041_first_missing_positive.cpp) |
