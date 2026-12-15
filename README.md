@@ -1,22 +1,22 @@
 # 🏆 LeetCode Solutions
 
 > **[hamber134](https://leetcode.com/u/hamber134/)** 的 LeetCode 解題紀錄
-> 自動整合並更新於 2026/12/15
+> 自動整合並更新於 2026/12/16
 
 ## 📊 統計
 
 | 難度 | 數量 |
 |------|------|
 | 🟢 Easy | 195 |
-| 🟡 Medium | 471 |
-| 🔴 Hard | 114 |
-| **總計** | **780** |
+| 🟡 Medium | 472 |
+| 🔴 Hard | 115 |
+| **總計** | **782** |
 
 ## 📁 資料夾分類
 
 | 題號區間 | 收錄數量 | 連結 |
 |:--------:|:--------:|:----:|
-| **0001-1000** | 443 題 | [進入目錄](./0001-1000/) |
+| **0001-1000** | 445 題 | [進入目錄](./0001-1000/) |
 | **1001-2000** | 155 題 | [進入目錄](./1001-2000/) |
 | **2001-3000** | 106 題 | [進入目錄](./2001-3000/) |
 | **3001-4000** | 76 題 | [進入目錄](./3001-4000/) |
@@ -68,6 +68,7 @@
 | 41 | [First Missing Positive](https://leetcode.com/problems/first-missing-positive/) | 🔴 Hard | [0001-1000](./0001-1000/) | [解答](./0001-1000/0041_first_missing_positive.cpp) |
 | 42 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | 🔴 Hard | [0001-1000](./0001-1000/) | [解答](./0001-1000/0042_trapping_rain_water.cpp) |
 | 43 | [Multiply Strings](https://leetcode.com/problems/multiply-strings/) | 🟡 Medium | [0001-1000](./0001-1000/) | [解答](./0001-1000/0043_multiply_strings.cpp) |
+| 44 | [Wildcard Matching](https://leetcode.com/problems/wildcard-matching/) | 🔴 Hard | [0001-1000](./0001-1000/) | [解答](./0001-1000/0044_wildcard_matching.cpp) |
 | 45 | [Jump Game II](https://leetcode.com/problems/jump-game-ii/) | 🟡 Medium | [0001-1000](./0001-1000/) | [解答](./0001-1000/0045_jump_game_ii.cpp) |
 | 46 | [Permutations](https://leetcode.com/problems/permutations/) | 🟡 Medium | [0001-1000](./0001-1000/) | [解答](./0001-1000/0046_permutations.cpp) |
 | 47 | [Permutations II](https://leetcode.com/problems/permutations-ii/) | 🟡 Medium | [0001-1000](./0001-1000/) | [解答](./0001-1000/0047_permutations_ii.cpp) |
