@@ -1,4 +1,4 @@
-// Problem 2116: Minimum Deletions to Make Array Beautiful
+// Problem 2216: Minimum Deletions to Make Array Beautiful
 // Difficulty: Medium
 // Language: cpp
 // URL: https://leetcode.com/problems/minimum-deletions-to-make-array-beautiful/
