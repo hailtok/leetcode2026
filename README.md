@@ -1,25 +1,25 @@
 # 🏆 LeetCode Solutions
 
 > **[hamber134](https://leetcode.com/u/hamber134/)** 的 LeetCode 解題紀錄
-> 自動整合並更新於 2026/12/17
+> 自動整合並更新於 2026/12/30
 
 ## 📊 統計
 
 | 難度 | 數量 |
 |------|------|
-| 🟢 Easy | 195 |
-| 🟡 Medium | 475 |
-| 🔴 Hard | 115 |
-| **總計** | **785** |
+| 🟢 Easy | 197 |
+| 🟡 Medium | 479 |
+| 🔴 Hard | 116 |
+| **總計** | **792** |
 
 ## 📁 資料夾分類
 
 | 題號區間 | 收錄數量 | 連結 |
 |:--------:|:--------:|:----:|
-| **0001-1000** | 445 題 | [進入目錄](./0001-1000/) |
-| **1001-2000** | 155 題 | [進入目錄](./1001-2000/) |
+| **0001-1000** | 446 題 | [進入目錄](./0001-1000/) |
+| **1001-2000** | 157 題 | [進入目錄](./1001-2000/) |
 | **2001-3000** | 109 題 | [進入目錄](./2001-3000/) |
-| **3001-4000** | 76 題 | [進入目錄](./3001-4000/) |
+| **3001-4000** | 80 題 | [進入目錄](./3001-4000/) |
 
 ## 📝 題目列表（僅展示題號 #1 ～ #300）
 
@@ -197,6 +197,7 @@
 | 215 | [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | 🟡 Medium | [0001-1000](./0001-1000/) | [解答](./0001-1000/0215_kth_largest_element_in_an_array.cpp) |
 | 216 | [Combination Sum III](https://leetcode.com/problems/combination-sum-iii/) | 🟡 Medium | [0001-1000](./0001-1000/) | [解答](./0001-1000/0216_combination_sum_iii.cpp) |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | 🟢 Easy | [0001-1000](./0001-1000/) | [解答](./0001-1000/0217_contains_duplicate.cpp) |
+| 218 | [The Skyline Problem](https://leetcode.com/problems/the-skyline-problem/) | 🔴 Hard | [0001-1000](./0001-1000/) | [解答](./0001-1000/0218_the_skyline_problem.cpp) |
 | 219 | [Contains Duplicate II](https://leetcode.com/problems/contains-duplicate-ii/) | 🟢 Easy | [0001-1000](./0001-1000/) | [解答](./0001-1000/0219_contains_duplicate_ii.cpp) |
 | 221 | [Maximal Square](https://leetcode.com/problems/maximal-square/) | 🟡 Medium | [0001-1000](./0001-1000/) | [解答](./0001-1000/0221_maximal_square.cpp) |
 | 222 | [Count Complete Tree Nodes](https://leetcode.com/problems/count-complete-tree-nodes/) | 🟡 Medium | [0001-1000](./0001-1000/) | [解答](./0001-1000/0222_count_complete_tree_nodes.cpp) |
